@@ -1,0 +1,491 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-12-10T08:53:36.990Z"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Dans quel environnement te sens-tu le plus à l'aise ?",
+      "options": [
+        {
+          "text": "Devant un ordinateur, à créer ou résoudre des énigmes",
+          "icon": "💻",
+          "sectors": [
+            "tech",
+            "marketing",
+            "creation"
+          ]
+        },
+        {
+          "text": "Au contact direct des gens, à aider, conseiller ou accueillir",
+          "icon": "🤝",
+          "sectors": [
+            "sante",
+            "commerce",
+            "hotellerie"
+          ]
+        },
+        {
+          "text": "Sur le terrain, en mouvement, à fabriquer ou réparer",
+          "icon": "🛠️",
+          "sectors": [
+            "artisanat",
+            "industrie",
+            "logistique"
+          ]
+        },
+        {
+          "text": "En pleine nature, au contact des animaux ou de l'environnement",
+          "icon": "🌿",
+          "sectors": [
+            "environnement",
+            "artisanat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Qu'est-ce qui te procure le plus de fierté à la fin d'une journée ?",
+      "options": [
+        {
+          "text": "Avoir imaginé un visuel, une vidéo ou un concept original",
+          "icon": "🎨",
+          "sectors": [
+            "creation",
+            "marketing"
+          ]
+        },
+        {
+          "text": "Avoir été utile à quelqu'un ou défendu une cause juste",
+          "icon": "❤️",
+          "sectors": [
+            "sante",
+            "droit",
+            "hotellerie"
+          ]
+        },
+        {
+          "text": "Avoir organisé un projet carré, chiffré ou bien planifié",
+          "icon": "📊",
+          "sectors": [
+            "admin",
+            "droit",
+            "logistique"
+          ]
+        },
+        {
+          "text": "Avoir construit ou réparé quelque chose de concret de mes mains",
+          "icon": "🔨",
+          "sectors": [
+            "artisanat",
+            "industrie",
+            "environnement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Si tu devais lancer un projet avec des amis, quel rôle prendrais-tu ?",
+      "options": [
+        {
+          "text": "Je crée le site web, l'appli ou la partie technique",
+          "icon": "⚡",
+          "sectors": [
+            "tech",
+            "industrie"
+          ]
+        },
+        {
+          "text": "Je gère la communication, les réseaux et l'image",
+          "icon": "📱",
+          "sectors": [
+            "marketing",
+            "creation",
+            "commerce"
+          ]
+        },
+        {
+          "text": "Je m'occupe du budget, des règles et de l'organisation",
+          "icon": "🗂️",
+          "sectors": [
+            "admin",
+            "droit",
+            "logistique"
+          ]
+        },
+        {
+          "text": "Je coordonne l'équipe sur le terrain et j'accueille le public",
+          "icon": "🌟",
+          "sectors": [
+            "hotellerie",
+            "commerce",
+            "sante"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "Quel type de stage te tente le plus pour commencer ?",
+      "options": [
+        {
+          "text": "Un stage court d'observation (1-2 semaines) pour voir l'envers du décor",
+          "icon": "👀",
+          "sectors": [
+            "droit",
+            "sante",
+            "artisanat"
+          ]
+        },
+        {
+          "text": "Une immersion créative ou digitale pour tester mes idées",
+          "icon": "🚀",
+          "sectors": [
+            "tech",
+            "creation",
+            "marketing"
+          ]
+        },
+        {
+          "text": "Un stage dynamique au contact d'une équipe et de clients",
+          "icon": "💬",
+          "sectors": [
+            "commerce",
+            "hotellerie",
+            "admin"
+          ]
+        },
+        {
+          "text": "Une expérience concrète en atelier, chantier ou extérieur",
+          "icon": "🌱",
+          "sectors": [
+            "environnement",
+            "industrie",
+            "logistique"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "Comment apprends-tu le mieux ?",
+      "options": [
+        {
+          "text": "En testant, en manipulant et en recommençant",
+          "icon": "🧪",
+          "sectors": [
+            "tech",
+            "artisanat",
+            "industrie"
+          ]
+        },
+        {
+          "text": "En observant et en posant des questions à des professionnels",
+          "icon": "🧐",
+          "sectors": [
+            "sante",
+            "droit",
+            "hotellerie"
+          ]
+        },
+        {
+          "text": "En lisant, en analysant et en structurant les informations",
+          "icon": "📚",
+          "sectors": [
+            "admin",
+            "droit",
+            "environnement"
+          ]
+        },
+        {
+          "text": "En créant, en présentant et en échangeant avec les autres",
+          "icon": "🎤",
+          "sectors": [
+            "creation",
+            "marketing",
+            "commerce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "question": "Quel cadre de travail t'attire le plus ?",
+      "options": [
+        {
+          "text": "Un bureau calme avec une équipe projet",
+          "icon": "🖥️",
+          "sectors": [
+            "tech",
+            "admin",
+            "marketing"
+          ]
+        },
+        {
+          "text": "Un lieu de soin, d'accueil ou de service",
+          "icon": "🏥",
+          "sectors": [
+            "sante",
+            "hotellerie",
+            "commerce"
+          ]
+        },
+        {
+          "text": "Un atelier, un chantier ou une usine",
+          "icon": "🔧",
+          "sectors": [
+            "artisanat",
+            "industrie",
+            "logistique"
+          ]
+        },
+        {
+          "text": "Le plein air, au contact du vivant",
+          "icon": "🌳",
+          "sectors": [
+            "environnement",
+            "artisanat",
+            "logistique"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "question": "Quelle mission te parlerait le plus ?",
+      "options": [
+        {
+          "text": "Protéger, soigner ou accompagner des personnes",
+          "icon": "🫶",
+          "sectors": [
+            "sante",
+            "environnement",
+            "droit"
+          ]
+        },
+        {
+          "text": "Conseiller, vendre ou accueillir du public",
+          "icon": "🛍️",
+          "sectors": [
+            "commerce",
+            "hotellerie",
+            "marketing"
+          ]
+        },
+        {
+          "text": "Construire, fabriquer ou réparer des choses utiles",
+          "icon": "🔨",
+          "sectors": [
+            "artisanat",
+            "industrie",
+            "logistique"
+          ]
+        },
+        {
+          "text": "Organiser, gérer ou sécuriser un projet",
+          "icon": "📋",
+          "sectors": [
+            "admin",
+            "droit",
+            "tech"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "question": "Quel est ton rapport aux autres dans un groupe ?",
+      "options": [
+        {
+          "text": "Je rassure et j'aide ceux qui en ont besoin",
+          "icon": "🤝",
+          "sectors": [
+            "sante",
+            "hotellerie",
+            "droit"
+          ]
+        },
+        {
+          "text": "Je convaincs et je négocie pour faire avancer le projet",
+          "icon": "🗣️",
+          "sectors": [
+            "commerce",
+            "marketing",
+            "droit"
+          ]
+        },
+        {
+          "text": "Je coordonne, je planifie et je répartis les tâches",
+          "icon": "🗓️",
+          "sectors": [
+            "admin",
+            "logistique",
+            "industrie"
+          ]
+        },
+        {
+          "text": "J'apporte les idées et je donne l'énergie créative",
+          "icon": "💡",
+          "sectors": [
+            "creation",
+            "marketing",
+            "tech"
+          ]
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "title": "Stage découverte Designer UI/UX & Web",
+      "company": "Atelier Pixel Solidaire",
+      "sectorId": "tech",
+      "sectorName": "Informatique, Tech et Numérique",
+      "location": "Paris",
+      "durationType": "decouverte",
+      "durationLabel": "1 mois • Dès que possible",
+      "badge": "Débutant accepté",
+      "description": "Viens observer comment on crée une application mobile de A à Z et participe aux tests utilisateurs."
+    },
+    {
+      "id": 2,
+      "title": "Immersion Auxiliaire Vétérinaire",
+      "company": "Clinique des 4 Pattes",
+      "sectorId": "environnement",
+      "sectorName": "Environnement, Agriculture et Monde animal",
+      "location": "Lyon",
+      "durationType": "observation",
+      "durationLabel": "2 semaines • Observation",
+      "badge": "Sans CV requis",
+      "description": "Découvre l'accueil des animaux, la préparation des soins et le quotidien d'une clinique vétérinaire."
+    },
+    {
+      "id": 3,
+      "title": "Assistant(e) Community Manager & Vidéo",
+      "company": "La Fabrik Culturelle",
+      "sectorId": "marketing",
+      "sectorName": "Marketing, Communication et Médias",
+      "location": "Télétravail",
+      "durationType": "decouverte",
+      "durationLabel": "2 mois • Hybride",
+      "badge": "Tutorat dédié",
+      "description": "Aide-nous à filmer les coulisses de nos événements culturels et à animer nos réseaux sociaux."
+    },
+    {
+      "id": 4,
+      "title": "Découverte Boulangerie-Pâtisserie Artisanale",
+      "company": "Maison Levain & Co",
+      "sectorId": "artisanat",
+      "sectorName": "Artisanat et Métiers manuels",
+      "location": "Nantes",
+      "durationType": "observation",
+      "durationLabel": "1 semaine • Immersion",
+      "badge": "Coup de cœur",
+      "description": "Mets la main à la pâte aux côtés de nos artisans boulangers pour découvrir le travail du levain."
+    },
+    {
+      "id": 5,
+      "title": "Stage Découverte Préparateur en Pharmacie",
+      "company": "Pharmacie du Centre",
+      "sectorId": "sante",
+      "sectorName": "Santé, Paramédical et Social",
+      "location": "Bordeaux",
+      "durationType": "observation",
+      "durationLabel": "2 semaines • Observation",
+      "badge": "Recrute fort",
+      "description": "Découvre le conseil aux patients, la gestion des ordonnances et l'organisation d'une officine."
+    },
+    {
+      "id": 6,
+      "title": "Assistant(e) Conducteur de Travaux Éco-BTP",
+      "company": "BâtiDurable France",
+      "sectorId": "industrie",
+      "sectorName": "Industrie, Ingénierie et BTP",
+      "location": "Lyon",
+      "durationType": "long",
+      "durationLabel": "3 mois • Immersion terrain",
+      "badge": "Possibilité alternance",
+      "description": "Suis les chantiers de rénovation énergétique aux côtés d'un conducteur de travaux expérimenté."
+    },
+    {
+      "id": 7,
+      "title": "Assistant(e) RH & Gestion Administrative",
+      "company": "Cabinet Nord Conseil",
+      "sectorId": "admin",
+      "sectorName": "Administration, Gestion et Finance",
+      "location": "Lille",
+      "durationType": "decouverte",
+      "durationLabel": "1 mois • Dès que possible",
+      "badge": "Première expérience",
+      "description": "Découvre le suivi des dossiers, l'organisation des plannings et l'accompagnement des équipes."
+    },
+    {
+      "id": 8,
+      "title": "Immersion Réception & Accueil Hôtelier",
+      "company": "Hôtel Azur Riviera",
+      "sectorId": "hotellerie",
+      "sectorName": "Hôtellerie, Restauration et Tourisme",
+      "location": "Nice",
+      "durationType": "observation",
+      "durationLabel": "2 semaines • Observation",
+      "badge": "Tutorat dédié",
+      "description": "Participe à l'accueil des clients, à la préparation des arrivées et à la vie d'un hôtel familial."
+    },
+    {
+      "id": 9,
+      "title": "Découverte Graphisme & Identité Visuelle",
+      "company": "Studio Encre & Papier",
+      "sectorId": "creation",
+      "sectorName": "Création, Design et Culture",
+      "location": "Bordeaux",
+      "durationType": "observation",
+      "durationLabel": "2 semaines • Atelier",
+      "badge": "Portfolio bienvenu",
+      "description": "Observe la création d'une identité de marque, de la recherche graphique à la mise en page finale."
+    },
+    {
+      "id": 10,
+      "title": "Stage Découverte Supply Chain & Logistique",
+      "company": "Flux Méditerranée",
+      "sectorId": "logistique",
+      "sectorName": "Logistique, Transport et Supply Chain",
+      "location": "Marseille",
+      "durationType": "decouverte",
+      "durationLabel": "1 mois • Immersion",
+      "badge": "Recrute fort",
+      "description": "Suis les flux de marchandises, la gestion des stocks et la coordination des livraisons au quotidien."
+    },
+    {
+      "id": 11,
+      "title": "Immersion Chargé(e) de Clientèle",
+      "company": "Sud Relation Client",
+      "sectorId": "commerce",
+      "sectorName": "Commerce, Vente et Relation Client",
+      "location": "Toulouse",
+      "durationType": "decouverte",
+      "durationLabel": "1 mois • Dès que possible",
+      "badge": "Débutant accepté",
+      "description": "Accompagne une équipe commerciale dans le conseil client, le suivi des demandes et la fidélisation."
+    },
+    {
+      "id": 12,
+      "title": "Découverte Droit & Notariat",
+      "company": "Étude Notariale du Rhin",
+      "sectorId": "droit",
+      "sectorName": "Droit et Justice",
+      "location": "Strasbourg",
+      "durationType": "observation",
+      "durationLabel": "2 semaines • Observation",
+      "badge": "Sans CV requis",
+      "description": "Découvre la préparation des actes, l'accueil des clients et le fonctionnement d'une étude notariale."
+    }
+  ],
+  "users": [],
+  "sessions": [],
+  "applications": [],
+  "quizSessions": []
+}

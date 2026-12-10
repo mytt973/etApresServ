@@ -1,0 +1,10 @@
+{
+  "name": "et-apres-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API Et Après ? (auth, profil, stages, quiz, rendez-vous)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
