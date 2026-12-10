@@ -27,6 +27,9 @@ const PORT = Number(process.env.PORT) || 3000;
 const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 jours
 const MAX_BODY_BYTES = 1024 * 1024;
 const CORS_ORIGIN = process.env.CORS_ORIGIN || "*";
+// URL du service EmailLanding (Render) qui envoie les emails de notification.
+const EMAIL_SERVICE_URL = String(process.env.EMAIL_SERVICE_URL || "").replace(/\/+$/, "");
+const EMAIL_REQUEST_TIMEOUT_MS = Number(process.env.EMAIL_REQUEST_TIMEOUT_MS) || 90000; // laisse le temps à Render de sortir de veille
 
 const DIPLOMAS = [
   "Non renseigné",
@@ -226,6 +229,53 @@ function sanitizeText(value, maxLength) {
 function getCounselor(id) {
   const value = sanitizeText(id, 40).toLowerCase();
   return COUNSELORS.find((counselor) => counselor.id === value) || null;
+}
+
+function getLatestAffinity(userId) {
+  const latest = db.quizSessions
+    .filter((session) => session.userId === userId)
+    .sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)))[0];
+  if (!latest) return "Non renseignée";
+  return latest.topSectorTitle || latest.topSector || "Non renseignée";
+}
+
+/**
+ * Prévient le service EmailLanding qu'un rendez-vous vient d'être demandé.
+ * L'envoi est "best effort" : un échec ne bloque jamais la prise de RDV.
+ */
+async function notifyAppointment(user, counselor) {
+  if (!EMAIL_SERVICE_URL) {
+    console.warn("[email] EMAIL_SERVICE_URL non définie : email de rendez-vous non envoyé.");
+    return false;
+  }
+
+  const payload = {
+    nom: user.lastName,
+    prenom: user.firstName,
+    affinite: getLatestAffinity(user.id),
+    email: user.email || "",
+    conseiller: counselor ? `${counselor.name} — ${counselor.role}` : "",
+  };
+
+  try {
+    const response = await fetch(`${EMAIL_SERVICE_URL}/send-appointment`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(EMAIL_REQUEST_TIMEOUT_MS),
+    });
+
+    if (!response.ok) {
+      const detail = await response.text().catch(() => "");
+      console.error(`[email] Échec de l'envoi (${response.status}) : ${detail.slice(0, 300)}`);
+      return false;
+    }
+
+    return true;
+  } catch (error) {
+    console.error("[email] Impossible de joindre le service EmailLanding :", error.message);
+    return false;
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -473,6 +523,12 @@ async function handleApi(req, res, pathname) {
     user.appointmentRequestedAt = new Date().toISOString();
     user.updatedAt = new Date().toISOString();
     persistDb();
+
+    // Notification par email (asynchrone : on ne fait pas attendre l'utilisateur).
+    notifyAppointment(user, counselor).catch((error) => {
+      console.error("[email] Erreur inattendue :", error);
+    });
+
     return sendJson(res, 200, { user: publicUser(user) });
   }
 
